@@ -1,0 +1,15 @@
+# game data and anything derived from it in bulk stays out of the repository
+base_ru/
+build/
+backups/
+orig_LINKDATA.IDX
+# intermediate files of the proofreading run (they contain the English script)
+chunks/
+out/
+work_*.json
+p5s_entries.json
+p5s_broken_codes.json
+patches/empty.json
+p5s_ru_install.py
+p5s_text_dump.py
+__pycache__/
